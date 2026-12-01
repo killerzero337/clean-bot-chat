@@ -1,0 +1,19 @@
+{
+  "name": "discord-purge-bot",
+  "version": "1.1.0",
+  "description": "Herramientas de limpieza segura para Discord (vista previa + código de confirmación)",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "preview": "node scripts/purge-preview.mjs",
+    "purge": "node scripts/purge-runner.mjs",
+    "forum": "node scripts/forum-purge.mjs",
+    "forum-all": "node scripts/forum-purge-all.mjs",
+    "targets": "node scripts/purge-targets.mjs",
+    "clear-replies": "node scripts/forum-clear-replies.mjs",
+    "nuke": "node scripts/purge-nuke.mjs"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}

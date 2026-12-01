@@ -1,0 +1,6 @@
+{
+  "forums": ["ID_FORO_1", "ID_FORO_2", "ID_FORO_3"],
+  "channels": [],
+  "includePinned": false,
+  "maxScan": 100000
+}
